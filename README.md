@@ -1,6 +1,6 @@
 <p align="left">
-  <a href="[https://hits.sh/github.com/urMinhaj/](https://hits.sh/github.com/urMinhaj/)">
-    <img alt="Profile Views" src="[https://hits.sh/github.com/urMinhaj.svg?style=flat-square&label=Profile%20Views&color=0e75b6](https://hits.sh/github.com/urMinhaj.svg?style=flat-square&label=Profile%20Views&color=0e75b6)" />
+  <a href="https://hits.sh/github.com/urMinhaj/">
+    <img alt="Profile Views" src="https://hits.sh/github.com/urMinhaj.svg?style=flat-square&label=Profile%20Views&color=0e75b6" />
   </a>
 </p>
 
@@ -39,17 +39,17 @@ Alongside analytics and BI, my undergraduate thesis explores **Privacy-Preservin
 
 ---
 
-### 🛠️ Core Stack &amp; Tools
+### 🛠️ Core Stack & Tools
 <p align="center">
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="Python" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" alt="SQL" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" alt="Pandas" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg)" alt="NumPy" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" alt="Git" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" alt="GitHub" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" alt="VS Code" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="46" height="46" />&nbsp;&nbsp;
-  <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/latex/latex-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/latex/latex-original.svg)" alt="LaTeX" width="46" height="46" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="SQL" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="48" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg" alt="LaTeX" width="48" height="48" />
 </p>
 
 <pre><code>const minhajurRahaman = {

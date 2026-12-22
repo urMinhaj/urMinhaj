@@ -18,6 +18,7 @@ I am a final-year B.Sc. in Computer Science & Engineering student at **BGC Trust
 Through my industrial training as a **Junior Data Analyst Intern at Brain Machine AI** and my remote **Data Analyst Internship at SWYNEX Technologies**, I have built end-to-end analytics workflows—from transaction-level data cleaning, validation, and KPI reconciliation to interactive **Power BI (DAX)** and **Microsoft Excel** dashboards, scenario modeling, and executive decision memos.
 
 Alongside analytics and BI, I am completing my undergraduate thesis on **Privacy-Preserving Explainable Federated Learning for Robust Chittagonian Dialect Sentiment Analysis under Non-IID Data Distributions**. In this research, I benchmark multilingual transformer architectures (**XLM-RoBERTa**, **IndicBERT**, and **BanglaBERT**) across a 5-client non-IID federated partition using **FedAvg** and **FedProx** aggregation strategies across multiple seeds, paired with post-hoc explainability via **LIME** and **SHAP** to ensure model transparency and trustworthiness.
+
 ---
 
 ### 🔭 Current Focus
@@ -30,13 +31,13 @@ Alongside analytics and BI, I am completing my undergraduate thesis on **Privacy
 
 ---
 
-### ⭐ Featured Analytics &amp; BI Work
+### ⭐ Featured Analytics & BI Work
 | Project | Core Stack | Repository |
 | :--- | :--- | :--- |
 | **DSE Market Analysis (2023 vs. 2026)** | Python, Pandas, Power BI, DAX | [View Repo](https://github.com/urMinhaj/dse-market-analysis-2023-vs-2026) |
-| **Retail Profitability &amp; Scenarios** (SWYNEX) | Excel, Power BI, SQL, Modeling | [View Repo](https://github.com/urMinhaj/SWYNEX-Present-quantified-recommendations) |
-| **KPI Dashboard &amp; Reconciliation** (SWYNEX) | Python, Analytics, Reporting | [View Repo](https://github.com/urMinhaj/SWYNEX-Build-management-KPI-dashboard) |
-| **Sales Data Cleanup &amp; Dashboard** (Brain Machine AI) | Excel, PivotTables, Slicers | [View Repo](https://github.com/urMinhaj/Excel-Sales-Data-Cleanup-Project) |
+| **Retail Profitability & Scenarios** (SWYNEX) | Excel, Power BI, SQL, Modeling | [View Repo](https://github.com/urMinhaj/SWYNEX-Present-quantified-recommendations) |
+| **KPI Dashboard & Reconciliation** (SWYNEX) | Python, Analytics, Reporting | [View Repo](https://github.com/urMinhaj/SWYNEX-Build-management-KPI-dashboard) |
+| **Sales Data Cleanup & Dashboard** (Brain Machine AI) | Excel, PivotTables, Slicers | [View Repo](https://github.com/urMinhaj/Excel-Sales-Data-Cleanup-Project) |
 
 ---
 
@@ -53,7 +54,7 @@ Alongside analytics and BI, I am completing my undergraduate thesis on **Privacy
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg" alt="LaTeX" width="48" height="48" />
 </p>
 
-const minhajurRahaman = {
+<pre><code>const minhajurRahaman = {
   identity: {
     name: "Minhajur Rahaman",
     role: "Junior Data Analyst & BI Enthusiast",
@@ -98,7 +99,8 @@ const minhajurRahaman = {
     "Business Intelligence (BI) Analyst",
     "Data Analytics Intern (Remote / International)"
   ]
-};
+};</code></pre>
+
 ---
 
 ### 🔗 Connect

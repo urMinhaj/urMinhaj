@@ -13,10 +13,11 @@
   <strong>Junior Data Analyst &amp; BI Enthusiast</strong> · Python, SQL, Power BI (DAX) &amp; Excel · Explainable Federated Learning
 </p>
 
-I am a final-year B.Sc. in Computer Science &amp; Engineering student at **BGC Trust University Bangladesh**, focusing on data analytics, business intelligence, ETL pipelines, and decision-ready reporting. Through my industrial training at **Brain Machine AI** and remote internship at **SWYNEX Technologies**, I turn raw datasets into validated KPIs, scenario models, and executive summaries.
+I am a final-year B.Sc. in Computer Science & Engineering student at **BGC Trust University Bangladesh** (CGPA: 3.30), specializing in **Data Analytics, Business Intelligence (BI), ETL pipelines, and decision-ready reporting**. My goal is to bridge the gap between raw, unstructured data and actionable business strategy.
 
-Alongside analytics and BI, my undergraduate thesis explores **Privacy-Preserving Explainable Federated Learning** for Chittagonian dialect sentiment analysis using XLM-RoBERTa, FedAvg, FedProx, LIME, and SHAP.
+Through my industrial training as a **Junior Data Analyst Intern at Brain Machine AI** and my remote **Data Analyst Internship at SWYNEX Technologies**, I have built end-to-end analytics workflows—from transaction-level data cleaning, validation, and KPI reconciliation to interactive **Power BI (DAX)** and **Microsoft Excel** dashboards, scenario modeling, and executive decision memos.
 
+Alongside analytics and BI, I am completing my undergraduate thesis on **Privacy-Preserving Explainable Federated Learning for Robust Chittagonian Dialect Sentiment Analysis under Non-IID Data Distributions**. In this research, I benchmark multilingual transformer architectures (**XLM-RoBERTa**, **IndicBERT**, and **BanglaBERT**) across a 5-client non-IID federated partition using **FedAvg** and **FedProx** aggregation strategies across multiple seeds, paired with post-hoc explainability via **LIME** and **SHAP** to ensure model transparency and trustworthiness.
 ---
 
 ### 🔭 Current Focus
@@ -52,15 +53,52 @@ Alongside analytics and BI, my undergraduate thesis explores **Privacy-Preservin
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg" alt="LaTeX" width="48" height="48" />
 </p>
 
-<pre><code>const minhajurRahaman = {
-  location: "Chattogram, Bangladesh",
-  education: "B.Sc. in CSE, BGC Trust University Bangladesh",
-  languages: ["Python", "SQL", "T-SQL", "Java"],
-  analyticsAndBI: ["Power BI (DAX)", "Excel", "Pandas", "NumPy", "ETL", "EDA"],
-  research: ["Federated Learning", "XLM-RoBERTa", "LIME", "SHAP"],
-  tools: ["Git", "GitHub", "Google Colab", "LaTeX", "Overleaf"]
-};</code></pre>
+const minhajurRahaman = {
+  identity: {
+    name: "Minhajur Rahaman",
+    role: "Junior Data Analyst & BI Enthusiast",
+    location: "Chattogram, Bangladesh",
+    education: "B.Sc. in CSE (Final Year), BGC Trust University Bangladesh",
+    portfolio: "https://urminhaj.github.io/"
+  },
 
+  experience: [
+    {
+      role: "Junior Data Analyst Intern (Industrial Training)",
+      organization: "Brain Machine AI",
+      focus: ["Sales Data Cleanup", "KPI Dashboards", "PivotTables & Slicers"]
+    },
+    {
+      role: "Data Analyst Intern (Remote)",
+      organization: "SWYNEX Technologies",
+      focus: [
+        "Transaction Cleaning & Validation",
+        "Sales & Margin Analytics",
+        "Management KPI Reconciliation",
+        "Scenario Modeling & Executive Memos"
+      ]
+    }
+  ],
+
+  coreStack: {
+    languagesAndQuerying: ["Python", "SQL", "T-SQL", "Java"],
+    businessIntelligence: ["Power BI (DAX)", "Microsoft Excel", "KPI Design", "Scenario Modeling"],
+    dataEngineeringAndEDA: ["Pandas", "NumPy", "ETL Pipelines", "Data Validation", "EDA"],
+    authoringAndVersionControl: ["Git", "GitHub", "Google Colab", "LaTeX", "Overleaf"]
+  },
+
+  research: {
+    topic: "Privacy-Preserving Explainable Federated Learning (Chittagonian Sentiment)",
+    methods: ["FedAvg", "FedProx", "XLM-RoBERTa", "BanglaBERT", "IndicBERT"],
+    explainability: ["LIME", "SHAP"]
+  },
+
+  targetRoles: [
+    "Junior Data Analyst",
+    "Business Intelligence (BI) Analyst",
+    "Data Analytics Intern (Remote / International)"
+  ]
+};
 ---
 
 ### 🔗 Connect

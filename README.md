@@ -1,9 +1,10 @@
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=urMinhaj&label=Profile%20views&color=0e75b6&style=flat" alt="urMinhaj" />
+  <img src="[https://komarev.com/ghpvc/?username=urMinhaj&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=urMinhaj&label=Profile%20views&color=0e75b6&style=flat)" alt="urMinhaj" />
 </p>
 
-<!-- ব্যানার ইমেজ: নিজের একটা ব্যানার বানিয়ে এই রিপোজিটরিতে আপলোড করে নিচের লাইনটা আনকমেন্ট করতে পারো -->
-<!-- <p align="center"><img src="./banner.png" alt="Minhajur Rahaman Banner" width="100%"/></p> -->
+<p align="center">
+  <img src="./banner.png" alt="Minhajur Rahaman Banner" width="100%"/>
+</p>
 
 <h1 align="center">Hello! I am Minhajur Rahaman</h1>
 <h3 align="center">Junior Data Analyst & BI Enthusiast | Python, SQL, Power BI & Excel | Explainable Federated Learning</h3>
@@ -24,10 +25,19 @@ Alongside analytics and BI, I am completing my undergraduate thesis on **Privacy
 
 ---
 
+### ⭐ Featured Analytics & BI Projects
+| Project | Tech Stack | Link |
+| :--- | :--- | :--- |
+| **DSE Power BI Dashboard & ETL Pipeline** (2.5M+ rows) | Python, Pandas, Power BI, DAX | [View Repo](https://github.com/urMinhaj/dse-market-analysis-2023-vs-2026) |
+| **Retail Profitability Analysis** (SWYNEX Internship) | Excel, Power BI, SQL, Scenario Modeling | [View Repo](https://github.com/urMinhaj/SWYNEX-Present-quantified-recommendations) |
+| **Interactive Sales Dashboard** (Brain Machine AI) | Microsoft Excel, PivotTables, Slicers | [View Repo](https://github.com/urMinhaj/Excel-Sales-Data-Cleanup-Project) |
+
+---
+
 ### 🔥 Languages, Tools and Frameworks 🔥
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,latex,java,html,css,php,vscode" alt="Tech Stack" />
+  <img src="[https://skillicons.dev/icons?i=python,mysql,git,github,latex,java,html,css,php,vscode](https://skillicons.dev/icons?i=python,mysql,git,github,latex,java,html,css,php,vscode)" alt="Tech Stack" />
 </p>
 
 ```javascript

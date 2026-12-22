@@ -1,5 +1,7 @@
 <p align="left">
-  <img src="[https://komarev.com/ghpvc/?username=urMinhaj&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=urMinhaj&label=Profile%20views&color=0e75b6&style=flat)" alt="urMinhaj" />
+  <a href="https://hits.sh/github.com/urMinhaj/">
+    <img alt="Profile Views" src="https://hits.sh/github.com/urMinhaj.svg?style=flat-square&label=Profile%20Views&color=00d2ff" />
+  </a>
 </p>
 
 <p align="center">
@@ -37,7 +39,12 @@ Alongside analytics and BI, I am completing my undergraduate thesis on **Privacy
 ### 🔥 Languages, Tools and Frameworks 🔥
 
 <p align="center">
-  <img src="[https://skillicons.dev/icons?i=python,mysql,git,github,latex,java,html,css,php,vscode](https://skillicons.dev/icons?i=python,mysql,git,github,latex,java,html,css,php,vscode)" alt="Tech Stack" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" />
 </p>
 
 ```javascript
